@@ -2,9 +2,9 @@
 
 HTML ir CSS atsiskaitymas, Vilnius Coding School.
 
-- **Vardas, pavardė:** (įrašyk)
-- **Grupė:** (įrašyk)
-- **GitHub Pages nuoroda (nebūtina):** (įrašyk, jei publikavai)
+Žilvinas Kožemekinas
+10.19 Ilgieji Javascript vakariniai 492
+https://github.com/MrFluffyKitten/VilniusCodingSchool_HTML_CSS_Atsiskaitymas
 
 ## Kaip peržiūrėti
 
