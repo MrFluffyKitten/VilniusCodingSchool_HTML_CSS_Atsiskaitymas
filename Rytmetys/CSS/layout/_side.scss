@@ -1,0 +1,18 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+.sidePannel {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 0.5rem;
+  padding: 2rem;
+  background-color: $subBgColor;
+  border-radius: 30px;
+  h2 {
+    margin: 0;
+  }
+  li {
+    margin: 1rem 0;
+  }
+}

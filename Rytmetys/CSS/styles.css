@@ -574,4 +574,19 @@ body {
 .btnDark {
   width: 30%;
   align-self: flex-start;
+}
+
+.sidePannel {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 0.5rem;
+  padding: 2rem;
+  background-color: #f4ecdd;
+  border-radius: 30px;
+}
+.sidePannel h2 {
+  margin: 0;
+}
+.sidePannel li {
+  margin: 1rem 0;
 }/*# sourceMappingURL=styles.css.map */
