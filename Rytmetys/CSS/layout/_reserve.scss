@@ -1,0 +1,21 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+.reserve {
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  background-color: $subBgColor;
+  &__nav {
+    display: flex;
+    gap: 1rem;
+  }
+  a {
+    color: $mainThemeColorLight;
+    text-decoration: underline;
+  }
+  p {
+    margin: 0;
+  }
+}

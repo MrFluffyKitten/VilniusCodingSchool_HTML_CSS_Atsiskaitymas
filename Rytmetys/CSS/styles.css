@@ -145,6 +145,7 @@ h3 {
   gap: 0.5rem;
   justify-content: space-around;
   align-content: center;
+  font-weight: 600;
 }
 .header__nav a {
   border-bottom: 2px solid #fffbf2;
@@ -488,4 +489,22 @@ h3 {
 }
 .invitation p {
   justify-self: center;
+}
+
+.reserve {
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4ecdd;
+}
+.reserve__nav {
+  display: flex;
+  gap: 1rem;
+}
+.reserve a {
+  color: #0f5c4d;
+  text-decoration: underline;
+}
+.reserve p {
+  margin: 0;
 }/*# sourceMappingURL=styles.css.map */
