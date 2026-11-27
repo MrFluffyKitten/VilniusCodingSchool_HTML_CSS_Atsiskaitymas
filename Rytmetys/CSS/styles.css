@@ -589,4 +589,23 @@ body {
 }
 .sidePannel li {
   margin: 1rem 0;
+}
+
+.query {
+  background-color: #0a4237;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  margin: 0.5rem;
+  margin-bottom: 3rem;
+  border-radius: 30px;
+}
+.query h2 {
+  margin: 0;
+}
+.query a {
+  color: #ffffff;
+  text-decoration: underline;
+  font-size: 1.5rem;
 }/*# sourceMappingURL=styles.css.map */

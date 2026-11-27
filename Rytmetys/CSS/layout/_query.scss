@@ -1,0 +1,22 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+.query {
+  background-color: $mainThemeColorDark;
+  color: $whiteBgAndText;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  margin: 0.5rem;
+  margin-bottom: 3rem;
+  border-radius: 30px;
+  h2 {
+    margin: 0;
+  }
+  a {
+    color: $whiteBgAndText;
+    text-decoration: underline;
+    font-size: 1.5rem;
+  }
+}
