@@ -1,3 +1,4 @@
+@charset "UTF-8";
 html *:link {
   text-decoration: none;
   text-decoration-color: none;
@@ -62,7 +63,7 @@ h3 {
   max-width: 80vw;
 }
 .hero__cafeName {
-  font-size: 0.8rem;
+  font-size: 1.125rem;
 }
 
 .nav {
@@ -83,6 +84,30 @@ h3 {
   font-size: 0.9rem;
 }
 
+.btnDark {
+  background-color: #0a4237;
+  color: #e6f2ec;
+  padding: 0.8rem;
+  border-radius: 30px;
+  justify-self: center;
+  align-self: center;
+  width: 90vw;
+  display: block;
+  text-align: center;
+}
+
+.btnLight {
+  background-color: #fffbf2;
+  color: #0a4237;
+  font-weight: 600;
+  border: 2px solid #0a4237;
+  padding: 0.8rem;
+  border-radius: 30px;
+  width: 90vw;
+  display: block;
+  text-align: center;
+}
+
 .header {
   background-color: #fffbf2;
   display: flex;
@@ -93,6 +118,7 @@ h3 {
   border-bottom: 2px solid #e6dac3;
   padding: 1.5rem;
 }
+.header :visited,
 .header :link {
   color: #1e2a28;
 }
@@ -167,4 +193,43 @@ h3 {
 }
 .footer__copyright {
   border-top: 2px solid #566561;
+}
+
+.hero {
+  background-color: #fffbf2;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  align-content: center;
+  padding: 2rem 0.5rem;
+}
+.hero__cafeName {
+  color: #0f5c4d;
+  font-weight: 800;
+}
+.hero img {
+  width: 100%;
+  height: 80%;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.hero__picture {
+  position: relative;
+}
+.hero__textPicture {
+  position: relative;
+  z-index: 1;
+  top: 5rem;
+  left: 1rem;
+  width: 65vw;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background-color: #fffbf2;
+  border-radius: 30px;
+}
+.hero__textPicture:before {
+  color: #0a4237;
+  font-size: 1.5rem;
+  content: "● ";
 }/*# sourceMappingURL=styles.css.map */

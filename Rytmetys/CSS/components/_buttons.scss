@@ -1,0 +1,26 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+.btnDark {
+  background-color: $mainThemeColorDark;
+  color: $accentTextColor;
+  padding: 0.8rem;
+  border-radius: 30px;
+  justify-self: center;
+  align-self: center;
+  width: 90vw;
+  display: block;
+  text-align: center;
+}
+.btnLight {
+  background-color: $mainBgColor;
+  color: $mainThemeColorDark;
+  font-weight: 600;
+  border: 2px solid $mainThemeColorDark;
+  padding: 0.8rem;
+  border-radius: 30px;
+  width: 90vw;
+  display: block;
+  text-align: center;
+}
