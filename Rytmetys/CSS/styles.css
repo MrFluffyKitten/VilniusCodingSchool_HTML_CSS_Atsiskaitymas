@@ -446,4 +446,20 @@ h3 {
 }
 .contact__cellBold {
   font-weight: 600;
+}
+
+.location img {
+  border-radius: 30px;
+}
+.location p {
+  margin: 2rem 0rem 0rem;
+}
+.location__contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.location__contactInfo a {
+  color: #0f5c4d;
+  text-decoration: underline;
 }/*# sourceMappingURL=styles.css.map */
