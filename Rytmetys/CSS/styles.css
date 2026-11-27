@@ -113,6 +113,19 @@ h3 {
   text-align: center;
 }
 
+.btnAccent {
+  background-color: #d99a14;
+  color: #1e2a28;
+  font-weight: 600;
+  padding: 0.8rem;
+  border-radius: 30px;
+  justify-self: center;
+  align-self: center;
+  width: 30vw;
+  display: block;
+  text-align: center;
+}
+
 .header {
   background-color: #fffbf2;
   display: flex;
@@ -462,4 +475,17 @@ h3 {
 .location__contactInfo a {
   color: #0f5c4d;
   text-decoration: underline;
+}
+
+.invitation {
+  background-color: #0f5c4d;
+  color: #ffffff;
+  padding: 5rem 1rem;
+}
+.invitation h2 {
+  margin-top: 0rem;
+  justify-self: center;
+}
+.invitation p {
+  justify-self: center;
 }/*# sourceMappingURL=styles.css.map */

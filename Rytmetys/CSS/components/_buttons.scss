@@ -24,3 +24,15 @@
   display: block;
   text-align: center;
 }
+.btnAccent {
+  background-color: $accentColorDark;
+  color: $mainTextColor;
+  font-weight: 600;
+  padding: 0.8rem;
+  border-radius: 30px;
+  justify-self: center;
+  align-self: center;
+  width: 30vw;
+  display: block;
+  text-align: center;
+}

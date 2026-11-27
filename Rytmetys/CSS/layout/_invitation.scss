@@ -1,0 +1,16 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+.invitation {
+  background-color: $mainThemeColorLight;
+  color: $whiteBgAndText;
+  padding: 5rem 1rem;
+  h2 {
+    margin-top: 0rem;
+    justify-self: center;
+  }
+  p {
+    justify-self: center;
+  }
+}
