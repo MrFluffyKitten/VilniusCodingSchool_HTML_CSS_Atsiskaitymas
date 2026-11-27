@@ -1,0 +1,96 @@
+// Base font styles for both HTML files
+
+html {
+  // Remove hyperlink formatting
+  *:link {
+    text-decoration: none;
+    text-decoration-color: none;
+  }
+  // Backup font
+  font-family: sans-serif;
+  // Main font
+  font-family: "Inter";
+  // Main text size
+  font-size: 16px;
+}
+
+h1,
+h2,
+h3,
+.header__logo,
+.footer__logo {
+  // Backup font
+  font-family: Georgia, "Times New Roman", Times, serif;
+  // Main font
+  font-family: "DM Serif Display";
+  font-weight: 400;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+h2 {
+  font-size: 1.75rem;
+}
+h3 {
+  font-size: 1.25rem;
+}
+
+//Font sizes for increased sceen sizes
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.75rem;
+  }
+  h2 {
+    font-size: 2.25rem;
+  }
+  .nav {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+  h2 {
+    font-size: 2.5rem;
+  }
+}
+
+// Font styles for separate components
+
+.header__logo {
+  font-size: 1.75rem;
+}
+.footer__logo {
+  font-size: 1.75rem;
+}
+.hero {
+  &__text {
+    font-size: 1.125rem;
+    max-width: 80vw;
+  }
+  &__cafeName {
+    font-size: 0.8rem;
+  }
+}
+.nav {
+  font-size: 0.8rem;
+}
+.meniu__card {
+  p {
+    font-size: 0.9rem;
+  }
+  span {
+    font-size: 0.75rem;
+  }
+}
+.contact {
+  thead {
+    font-size: 0.75rem;
+  }
+  tfoot {
+    font-size: 0.9rem;
+  }
+}

@@ -9,17 +9,18 @@
       href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="CSS/styles.css" />
     <title>Rytmetys - kepyklėlė ir kavinė Vilniuje</title>
   </head>
   <body>
 
     <!-- Header -->
-    <header>
-      <a href="index.html#meniu">
+    <header class="header">
+      <a href="index.html#meniu" class="header__logo">
         <img src="../rytmetys-starteris/images/logo.svg" alt="Logo" />
         Rytmetys
       </a>
-      <div class="header__nav">
+      <div class="header__nav nav">
         <a href="#apie">Apie mus</a>
         <a href="#meniu">Meniu</a>
         <a href="#galerija">Galerija</a>
@@ -29,10 +30,10 @@
     </header>
 
     <!-- Hero -->
-    <hero>
-      <p>Kepyklėlė ir kavinė Vilniuje</p>
-      <h1>Pradėkite rytą su šviežia duona ir gera kava</h1>
-      <p>
+    <hero class="hero">
+      <p class="hero__cafeName">Kepyklėlė ir kavinė Vilniuje</p>
+      <h1 class="hero__title">Pradėkite rytą su šviežia duona ir gera kava</h1>
+      <p class="hero__text">
         Kepame kasdien nuo 6 valandos ryto, kavą skrudiname patys, o pusryčius
         patiekiame iki pat pietų.
       </p>
@@ -78,7 +79,7 @@
         <img src="../rytmetys-starteris/images/kruasanas.svg" alt="Kruasanas" />
         <div>
           <h3>Sviestinis kruasanas</h3>
-          <p>2,80 €</p>
+          <span>2,80 €</span>
         </div>
         <p>Traškus, daugiasluoksnis, kepamas kiekvieną rytą su sviestu.</p>
         <p>Populiaru</p>
@@ -91,7 +92,7 @@
         />
         <div>
           <h3>Avokado skrebutis</h3>
-          <p>6,50 €</p>
+          <span>6,50 €</span>
         </div>
         <p>
           Raugintos duonos riekė su avokadu, keptu kiaušiniu ir citrinos
@@ -106,7 +107,7 @@
         />
         <div>
           <h3>Cinamono suktinukas</h3>
-          <p>3,20 €</p>
+          <span>3,20 €</span>
         </div>
         <p>Minkštas mielinis suktinukas su cinamonu ir cukraus glaistu.</p>
         <p>Naujiena</p>
@@ -116,7 +117,7 @@
         <img src="../rytmetys-starteris/images/kapucinas.svg" alt="Kapučinas" />
         <div>
           <h3>Kapučinas</h3>
-          <p>3,40 €</p>
+          <span>3,40 €</span>
         </div>
         <p>Dvigubas espresso su šilto pieno puta.</p>
       </div>
@@ -125,7 +126,7 @@
         <img src="../rytmetys-starteris/images/kose.svg" alt="Avižinė košė" />
         <div>
           <h3>Avižinė košė</h3>
-          <p>5,80 €</p>
+          <span>5,80 €</span>
         </div>
         <p>Virta ant pieno ar vandens, su sezoninėmis uogomis ir medumi.</p>
         <p>Vegetariška</p>
@@ -138,7 +139,7 @@
         />
         <div>
           <h3>Morkų pyragas</h3>
-          <p>4,20 €</p>
+          <span>4,20 €</span>
         </div>
         <p>Drėgnas pyragas su graikiniais riešutais ir kreminio sūrio kremu.</p>
         <p>Naujiena</p>
@@ -175,7 +176,7 @@
     </section>
 
     <!-- Contact section -->
-     <section>
+     <section class="contact">
         <h2>Aplankykite mus</h2>
         <p>Mus rasite Vilniaus senamiestyje, ramioje gatvelėje netoli centro.</p>
         <h3>Darbo laikas</h3>
@@ -234,27 +235,28 @@
     </section>
 
      <!-- Footer -->
-    <footer>
-      <a href="index.html#meniu">
+    <footer class="footer">
+      <a href="index.html#meniu" class="footer__logo">
         <img src="../rytmetys-starteris/images/logo.svg" alt="Logo" />
         Rytmetys
       </a>
       <p>Kepyklėlė ir kavinė Vilniaus senamiestyje.</p>
-      <div class="footer__nav">
-        <h4>Nuorodos</h4>
+      
+      <div class="footer__nav nav">
+        <h4>NUORODOS</h4>
         <a href="#apie">Apie mus</a>
         <a href="#meniu">Meniu</a>
         <a href="#galerija">Galerija</a>
         <a href="#laikas">Darbo laikas</a>
         <a href="rezervacija.html">Registracija</a>
       </div>
-      <div>
-        <h4>Kontaktai</h4>
-        <p>Rytmečio g. 12, Vilnius</p>
-        <a href="tel:+37060000000">+370 600 00 000</a>
-        <a href="mailto:labas@rytmetys.example">labas@rytmetys.example</a>
+      <div class="footer__contact">
+        <h4>KONTAKTAI</h4>
+        <span>Rytmečio g. 12, Vilnius</span>
+        <span><a href="tel:+37060000000">+370 600 00 000</a></span>
+        <span><a href="mailto:labas@rytmetys.example">labas@rytmetys.example</a></span>
       </div>
-      <div>
+      <div class="footer__copyright">
         <p>© 2026 Rytmetys. Visos teisės saugomos.</p>
         <p>Išgalvota kavinė, sukurta mokomajam projektui.</p>
       </div>
