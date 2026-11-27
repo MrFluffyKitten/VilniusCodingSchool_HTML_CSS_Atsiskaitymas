@@ -36,35 +36,37 @@
         <p>Rezervacija</p>
       </div>
       <h1>Rezervuokite stalą</h1>
-      <p>
+      <p class="reserve__text">
         Užpildykite formą, o per dvi valandas patvirtinsime rezervaciją. Jei
         reikia skubiai, skambinkite.
       </p>
     </hero>
 
     <!-- Registration form -->
-    <form action="null">
+    <form action="null" class="form">
       <legend>Jūsų duomenys</legend>
 
-      <label for="name"></label>
+      <label for="name">Vardas ir pavardė</label>
       <input
         type="text"
         id="name"
         name="name"
         placeholder="Jonas Jonaitis"
         required
+        class="form__input"
       />
 
-      <label for="email"></label>
+      <label for="email">El. paštas</label>
       <input
         type="email"
         id="email"
         name="email"
         placeholder="jonas@pastas.lt"
         required
+        class="form__input"
       />
 
-      <label for="phone"></label>
+      <label for="phone">Telefono numeris</label>
       <input
         type="tel"
         id="phone"
@@ -74,25 +76,27 @@
         pattern="+[0-9]{3}-[0-9]{3}-[0-9]{2}-[0-9]{3}-[0-9]{5}"
         placeholder="+370 600 00 000"
         required
+        class="form__input"
       />
 
       <legend>Rezervacijos informacija</legend>
 
-      <label for="date"></label>
-      <input type="date" id="date" name="date" required />
+      <label for="date">Data</label>
+      <input type="date" id="date" name="date" required class="form__input" />
 
-      <label for="time"></label>
+      <label for="time">Laikas</label>
       <input
         type="time"
         id="time"
         name="time"
         min="07:00"
         max="19:00"
-        step="0:15"
+        step="900"
         required
+        class="form__input"
       />
 
-      <label for="guests"></label>
+      <label for="guests">Svečių skaičius</label>
       <input
         type="number"
         id="guests"
@@ -101,10 +105,11 @@
         max="10"
         placeholder="2"
         required
+        class="form__input"
       />
 
-      <label for="sittingLocation"></label>
-      <select name="sittingLocation" id="sittingLocation">
+      <label for="sittingLocation">Pageidaujama vieta</label>
+      <select name="sittingLocation" id="sittingLocation" class="form__input">
         <option value="none">Nesvarbu</option>
         <option value="none">Salėje</option>
         <option value="none">Terasoje</option>
@@ -114,36 +119,80 @@
       <legend>Papildomai</legend>
 
       <label for="rezervConfirm">Kaip patvirtinti rezervaciją?</label>
-      <input type="radio" id="rezervEmail" name="rezervConfirm" checked />
-      <label for="rezervEmail">El. paštu</label>
-      <input type="radio" id="rezervPhone" name="rezervConfirm" />
-      <label for="rezervPhone">SMS žinute</label>
+      <div class="form_confirmContact">
+        <div>
+          <input
+            type="radio"
+            id="rezervEmail"
+            name="rezervConfirm"
+            checked
+            class="form__input"
+          />
 
-      <label for="reservAdditional">Pageidavimai</label>
-      <input type="checkbox" id="kindChair" name="reservAdditional" />
-      Reikia vaikiškos kėdutės
-      <input type="checkbox" id="birthday" name="reservAdditional" />
-      Švenčiame gimtadienį
-      <input type="checkbox" id="alergy" name="reservAdditional" />
-      Turime alergijų (parašysiu komentare)
-
-      <label for="comment">Komentaras</label>
-      <input
-        type="text"
+          <label for="rezervEmail">El. paštu</label>
+        </div>
+        <div>
+          <input
+            type="radio"
+            id="rezervPhone"
+            name="rezervConfirm"
+            class="form__input"
+          />
+          <label for="rezervPhone">SMS žinute</label>
+        </div>
+      </div>
+      <label for="reservAdditional" class="form__additionalReq">
+        Pageidavimai
+      </label>
+      <div>
+        <input
+          type="checkbox"
+          id="kindChair"
+          name="reservAdditional"
+          class="form__input"
+        />
+        Reikia vaikiškos kėdutės
+      </div>
+      <div>
+        <input
+          type="checkbox"
+          id="birthday"
+          name="reservAdditional"
+          class="form__input"
+        />
+        Švenčiame gimtadienį
+      </div>
+      <div>
+        <input
+          type="checkbox"
+          id="alergy"
+          name="reservAdditional"
+          class="form__input"
+        />
+        Turime alergijų (parašysiu komentare)
+      </div>
+      <label for="comment" class="form__comment">Komentaras</label>
+      <textarea
         id="comment"
         name="comment"
-        aria-rowcount="4"
+        rows="4"
         maxlength="300"
         placeholder="Pvz., atvyksime su vežimėliu"
-      />
-
-      <input type="checkbox" id="rezervConfim" name="rezervConfim" required />
-      <label for="rezervConfim">
-        Sutinku, kad mano duomenys būtų naudojami rezervacijai patvirtinti
-      </label>
-
-      <input type="button" />
-      Siųsti rezervaciją
+        class="form__inputText"
+      ></textarea>
+      <div>
+        <input
+          type="checkbox"
+          id="rezervConfim"
+          name="rezervConfim"
+          required
+          class="form__input"
+        />
+        <label for="rezervConfim" class="form__confirm">
+          Sutinku, kad mano duomenys būtų naudojami rezervacijai patvirtinti
+        </label>
+      </div>
+      <a href="rezervacija.html" class="btnDark">Siųsti rezervaciją</a>
     </form>
 
     <section>

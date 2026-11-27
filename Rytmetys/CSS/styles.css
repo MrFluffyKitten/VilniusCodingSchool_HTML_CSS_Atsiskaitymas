@@ -501,10 +501,77 @@ h3 {
   display: flex;
   gap: 1rem;
 }
+.reserve__text {
+  color: #566561;
+}
 .reserve a {
   color: #0f5c4d;
   text-decoration: underline;
 }
 .reserve p {
   margin: 0;
+}
+
+body {
+  background-color: #fffbf2;
+}
+
+.form {
+  margin: 0.5rem;
+  padding: 1.5rem;
+  border: 1px solid #e6dac3;
+  border-radius: 30px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.form__input {
+  min-height: 1rem;
+  padding: 0.5rem;
+}
+.form__inputText {
+  height: 15rem;
+}
+.form_confirmContact {
+  display: flex;
+  gap: 1.5rem;
+}
+.form__additionalReq {
+  margin-top: 1rem;
+}
+.form label {
+  font-weight: 600;
+}
+.form legend, .form__comment {
+  margin-top: 1rem;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+.form__inputText {
+  border-radius: 30px;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+.form input,
+.form select {
+  font-size: 0.9rem;
+}
+.form input[type=checkbox] {
+  width: 1rem;
+  height: 1rem;
+}
+.form input[type=radio] {
+  width: 1rem;
+  height: 1rem;
+}
+.form__confirm {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #566561;
+}
+
+.btnDark {
+  width: 30%;
+  align-self: flex-start;
 }/*# sourceMappingURL=styles.css.map */

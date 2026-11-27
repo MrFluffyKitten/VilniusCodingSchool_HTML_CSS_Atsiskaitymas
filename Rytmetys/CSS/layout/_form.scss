@@ -1,0 +1,67 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+body {
+  background-color: $mainBgColor;
+}
+.form {
+  margin: 0.5rem;
+  padding: 1.5rem;
+  border: 1px solid $borderColor;
+  border-radius: 30px;
+  background-color: $whiteBgAndText;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  &__input {
+    min-height: 1rem;
+    padding: 0.5rem;
+  }
+  &__inputText {
+    height: 15rem;
+  }
+  &_confirmContact {
+    display: flex;
+    gap: 1.5rem;
+  }
+  &__additionalReq {
+    margin-top: 1rem;
+  }
+  label {
+    font-weight: 600;
+  }
+  legend,
+  &__comment {
+    margin-top: 1rem;
+    font-weight: 600;
+    font-size: 1.5rem;
+  }
+  &__inputText {
+    border-radius: 30px;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  input,
+  select {
+    font-size: 0.9rem;
+  }
+  input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+  }
+  input[type="radio"] {
+    width: 1rem;
+    height: 1rem;
+  }
+  &__confirm {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: $secondaryTextColor;
+  }
+}
+.btnDark {
+  width: 30%;
+  align-self: flex-start;
+}

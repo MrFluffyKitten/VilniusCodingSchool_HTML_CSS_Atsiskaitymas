@@ -11,6 +11,9 @@
     display: flex;
     gap: 1rem;
   }
+  &__text {
+    color: $secondaryTextColor;
+  }
   a {
     color: $mainThemeColorLight;
     text-decoration: underline;
