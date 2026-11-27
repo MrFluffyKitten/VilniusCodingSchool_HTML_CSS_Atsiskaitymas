@@ -21,3 +21,10 @@ $accentTextColor: #e6f2ec;
 $errorColor: #b3261e;
 $accentColorLight: #f2b632;
 $accentColorDark: #d99a14;
+
+// Shadow scaling
+$cardBorderShadow: 0 2px 4px rgba(30, 42, 40, 0.04);
+
+@media (min-width: 1024px) {
+  $cardBorderShadow: 0 8px 24px rgba(30, 42, 40, 0.06);
+}

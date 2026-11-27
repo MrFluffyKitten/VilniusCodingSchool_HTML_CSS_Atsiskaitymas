@@ -44,7 +44,7 @@
     </hero>
 
     <!-- Apie -->
-    <section id="apie">
+    <section id="apie" class="about">
       <img src="../rytmetys-starteris/images/apie.svg" alt="Kavinės baras" />
       <h2>Duona, kuri kvepia visam kvartalui</h2>
       <p>
@@ -56,7 +56,7 @@
         Naudojame sezonines vietines žaliavas, o neparduotus kepinius vakare
         dovanojame vietos bendruomenei.
       </p>
-      <ul>
+      <ul class="about__list">
         <li>Duona kepama kiekvieną rytą</li>
         <li>Kava skrudinama Lietuvoje</li>
         <li>Pusryčiai iki 12:00, savaitgaliais iki 14:00</li>
@@ -64,83 +64,98 @@
     </section>
 
     <!-- Meniu -->
-    <section id="meniu">
-      <h2>Mūsų meniu</h2>
+    <section id="meniu" class="meniu">
+      <div class="meniu__head">
+        <h2>Mūsų meniu</h2>
       <p>
         Kiekvieną rytą kepame šviežiai, todėl kai kurie skanėstai baigiasi
         gerokai anksčiau nei pietūs.
       </p>
-
-      <!-- Meniu cards -->
-      <div class="meniu__card">
+    </div>
+    <!-- Meniu cards -->
+    <div class="meniu__card">
         <img src="../rytmetys-starteris/images/kruasanas.svg" alt="Kruasanas" />
-        <div>
-          <h3>Sviestinis kruasanas</h3>
-          <span>2,80 €</span>
+        <div class="meniu__cardBody">
+            <div class="meniu__cardHead">
+                <h3>Sviestinis kruasanas</h3>
+                <span>2,80 €</span>
+            </div>
+            <p>Traškus, daugiasluoksnis, kepamas kiekvieną rytą su sviestu.</p>
+            <div class="meniu__cardTag">
+            Populiaru
+            </div>
         </div>
-        <p>Traškus, daugiasluoksnis, kepamas kiekvieną rytą su sviestu.</p>
-        <p>Populiaru</p>
-      </div>
+    </div>
 
-      <div class="meniu__card">
+    <div class="meniu__card">
         <img
           src="../rytmetys-starteris/images/sumustinis.svg"
           alt="Avokado skrebutis"
         />
-        <div>
-          <h3>Avokado skrebutis</h3>
-          <span>6,50 €</span>
+        <div class="meniu__cardBody">
+            <div class="meniu__cardHead">
+                <h3>Avokado skrebutis</h3>
+                <span>6,50 €</span>
+            </div>        
+            <p>
+            Raugintos duonos riekė su avokadu, keptu kiaušiniu ir citrinos
+            sultimis.
+            </p>
         </div>
-        <p>
-          Raugintos duonos riekė su avokadu, keptu kiaušiniu ir citrinos
-          sultimis.
-        </p>
-      </div>
+    </div>
 
-      <div class="meniu__card">
+    <div class="meniu__card">
         <img
           src="../rytmetys-starteris/images/suktinukas.svg"
           alt="Cinamono suktinukas"
         />
-        <div>
-          <h3>Cinamono suktinukas</h3>
-          <span>3,20 €</span>
+        <div class="meniu__cardBody">
+            <div class="meniu__cardHead">
+                <h3>Cinamono suktinukas</h3>
+                <span>3,20 €</span>
+            </div>
+            <p>Minkštas mielinis suktinukas su cinamonu ir cukraus glaistu.</p>
+            <div class="meniu__cardTag">Naujiena</div>
         </div>
-        <p>Minkštas mielinis suktinukas su cinamonu ir cukraus glaistu.</p>
-        <p>Naujiena</p>
-      </div>
+    </div>
 
-      <div class="meniu__card">
+    <div class="meniu__card">
         <img src="../rytmetys-starteris/images/kapucinas.svg" alt="Kapučinas" />
-        <div>
-          <h3>Kapučinas</h3>
-          <span>3,40 €</span>
+        <div class="meniu__cardBody">
+            <div class="meniu__cardHead">
+                <h3>Kapučinas</h3>
+                <span>3,40 €</span>
+            </div>
+            <p>Dvigubas espresso su šilto pieno puta.</p>
         </div>
-        <p>Dvigubas espresso su šilto pieno puta.</p>
-      </div>
+    </div>
 
-      <div class="meniu__card">
+    <div class="meniu__card">
         <img src="../rytmetys-starteris/images/kose.svg" alt="Avižinė košė" />
-        <div>
-          <h3>Avižinė košė</h3>
-          <span>5,80 €</span>
+        <div class="meniu__cardBody">
+            <div class="meniu__cardHead">
+                <h3>Avižinė košė</h3>
+                <span>5,80 €</span>
+            </div>
+            <p>Virta ant pieno ar vandens, su sezoninėmis uogomis ir medumi.</p>
+            <div class="meniu__cardTag">Vegetariška</div>
         </div>
-        <p>Virta ant pieno ar vandens, su sezoninėmis uogomis ir medumi.</p>
-        <p>Vegetariška</p>
-      </div>
+    </div>
 
-      <div class="meniu__card">
+    <div class="meniu__card">
         <img
           src="../rytmetys-starteris/images/pyragas.svg"
           alt="Morkų pyragas"
         />
-        <div>
-          <h3>Morkų pyragas</h3>
-          <span>4,20 €</span>
+        <div class="meniu__cardBody">
+            <div class="meniu__cardHead">
+                <h3>Morkų pyragas</h3>
+                <span>4,20 €</span>
+            </div>
+            <p>Drėgnas pyragas su graikiniais riešutais ir kreminio sūrio kremu.</p>
+            <div class="meniu__cardTag">Naujiena</div>
         </div>
-        <p>Drėgnas pyragas su graikiniais riešutais ir kreminio sūrio kremu.</p>
-        <p>Naujiena</p>
-      </div>
+    </div>
     </section>
 
     <!-- Gallery -->

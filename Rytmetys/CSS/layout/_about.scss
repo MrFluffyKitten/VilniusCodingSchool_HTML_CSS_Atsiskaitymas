@@ -1,0 +1,38 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+.about {
+  background-color: $subBgColor;
+  padding: 3rem 1rem;
+  img {
+    border-radius: 30px;
+    overflow: hidden;
+  }
+  h2 {
+    margin-top: 2rem;
+    margin-bottom: 0rem;
+  }
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-left: 0;
+    li::marker {
+      content: none;
+    }
+    li:before {
+      content: "✓";
+      display: inline-grid;
+      margin-right: 0.75rem;
+      place-items: center;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 50%;
+      background: $accentColorDark;
+      color: $mainTextColor;
+      font-size: 1rem;
+      font-weight: 800;
+    }
+  }
+}

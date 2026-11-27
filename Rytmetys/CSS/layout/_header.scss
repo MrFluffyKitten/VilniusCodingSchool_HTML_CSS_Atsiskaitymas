@@ -13,6 +13,8 @@
   align-content: center;
   border-bottom: 2px solid $borderColor;
   padding: 1.5rem;
+
+  // Remove link coloring
   :visited,
   :link {
     color: $mainTextColor;

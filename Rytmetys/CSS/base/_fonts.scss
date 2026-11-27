@@ -82,10 +82,16 @@ h3 {
   p {
     font-size: 0.9rem;
   }
-  span {
-    font-size: 0.75rem;
+
+  h3 {
+    font-weight: 700;
   }
 }
+.meniu__cardTag {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
 .contact {
   thead {
     font-size: 0.75rem;

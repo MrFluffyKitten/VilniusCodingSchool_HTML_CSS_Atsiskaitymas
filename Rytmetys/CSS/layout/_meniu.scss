@@ -1,0 +1,64 @@
+// Reference to base colors and fonts
+@use "../base/fonts" as *;
+@use "../base/colors" as *;
+
+.meniu {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  gap: 1rem;
+  background-color: $mainBgColor;
+  color: $mainTextColor;
+
+  &__head {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    background-color: $whiteBgAndText;
+    border: 1px solid $whiteBgAndText;
+    box-shadow: $cardBorderShadow;
+    border-radius: 20px;
+
+    p {
+      color: $secondaryTextColor;
+    }
+
+    img {
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+  }
+  &__cardBody {
+    padding: 0 1.5rem 1.5rem;
+  }
+  &__cardHead {
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    padding: 0rem;
+    span {
+      font-size: 1rem;
+      display: inline-block;
+      justify-self: center;
+      align-self: center;
+      color: $mainThemeColorDark;
+      font-weight: 600;
+    }
+  }
+  &__cardTag {
+    padding: 0.5rem;
+    background-color: $accentColorLight;
+    width: fit-content;
+    border-radius: 20px;
+    margin: 0.5rem;
+  }
+}

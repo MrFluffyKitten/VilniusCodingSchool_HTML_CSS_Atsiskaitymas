@@ -73,8 +73,13 @@ h3 {
 .meniu__card p {
   font-size: 0.9rem;
 }
-.meniu__card span {
+.meniu__card h3 {
+  font-weight: 700;
+}
+
+.meniu__cardTag {
   font-size: 0.75rem;
+  font-weight: 700;
 }
 
 .contact thead {
@@ -232,4 +237,97 @@ h3 {
   color: #0a4237;
   font-size: 1.5rem;
   content: "● ";
+}
+
+.meniu {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  gap: 1rem;
+  background-color: #fffbf2;
+  color: #1e2a28;
+}
+.meniu__head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+}
+.meniu__card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(30, 42, 40, 0.04);
+  border-radius: 20px;
+}
+.meniu__card p {
+  color: #566561;
+}
+.meniu__card img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+.meniu__cardBody {
+  padding: 0 1.5rem 1.5rem;
+}
+.meniu__cardHead {
+  display: flex;
+  align-content: center;
+  justify-content: space-between;
+  padding: 0rem;
+}
+.meniu__cardHead span {
+  font-size: 1rem;
+  display: inline-block;
+  justify-self: center;
+  align-self: center;
+  color: #0a4237;
+  font-weight: 600;
+}
+.meniu__cardTag {
+  padding: 0.5rem;
+  background-color: #f2b632;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 20px;
+  margin: 0.5rem;
+}
+
+.about {
+  background-color: #f4ecdd;
+  padding: 3rem 1rem;
+}
+.about img {
+  border-radius: 30px;
+  overflow: hidden;
+}
+.about h2 {
+  margin-top: 2rem;
+  margin-bottom: 0rem;
+}
+.about__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 0;
+}
+.about__list li::marker {
+  content: none;
+}
+.about__list li:before {
+  content: "✓";
+  display: inline-grid;
+  margin-right: 0.75rem;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: #d99a14;
+  color: #1e2a28;
+  font-size: 1rem;
+  font-weight: 800;
 }/*# sourceMappingURL=styles.css.map */
